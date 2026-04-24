@@ -1,0 +1,23 @@
+// ui/components/TarjetaBase.kt
+package com.app.apptasks.ui.components
+
+import androidx.compose.foundation.layout.fillMaxWidth
+import androidx.compose.foundation.layout.padding
+import androidx.compose.material3.Card
+import androidx.compose.runtime.Composable
+import androidx.compose.ui.Modifier
+import androidx.compose.ui.unit.dp
+
+@Composable
+fun TarjetaBase(
+    modifier: Modifier = Modifier,
+    contenido: @Composable () -> Unit
+) {
+    Card(
+        modifier = modifier
+            .fillMaxWidth()
+            .padding(vertical = 4.dp)
+    ) {
+        contenido()
+    }
+}
